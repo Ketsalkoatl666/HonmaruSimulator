@@ -1,0 +1,68 @@
+:root {
+  font-family: Inter, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  color: #292923;
+  background: #f5f3ee;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, select { font: inherit; }
+button {
+  border: 1px solid #c9c5ba; border-radius: 7px; padding: 9px 13px;
+  color: #34342e; background: #fffefa; cursor: pointer;
+}
+button:hover:not(:disabled) { border-color: #777c67; background: #f3f2eb; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+.app-shell { width: min(1180px, calc(100% - 36px)); margin: 0 auto; padding: 34px 0 24px; }
+.topbar { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; margin-bottom: 24px; }
+.eyebrow { margin: 0 0 8px; color: #77796b; font-size: 10px; letter-spacing: .13em; }
+h1 { margin: 0; font-size: clamp(26px, 4vw, 36px); letter-spacing: .04em; }
+.subheading { color: #77796b; margin: 8px 0 0; font-size: 13px; }
+.quiet-button { font-size: 12px; }
+.panel, .resource-panel { background: #fffefa; border: 1px solid #e2dfd5; border-radius: 10px; padding: 19px; }
+.resource-panel { margin-bottom: 16px; }
+.section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 15px; }
+.section-heading h2 { font-size: 16px; margin: 0; }
+.section-heading span { color: #88877c; font-size: 11px; }
+.resource-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 9px; }
+.resource-card { border: 1px solid #e9e6dd; border-radius: 7px; padding: 11px 12px; display: flex; flex-direction: column; gap: 6px; }
+.resource-card span { color: #77796b; font-size: 12px; }
+.resource-card strong { font-size: 21px; font-variant-numeric: tabular-nums; }
+.resource-card.warning strong { color: #a34f3e; }
+.main-grid { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(260px, .85fr); gap: 16px; align-items: start; }
+.help-text { color: #77796b; font-size: 12px; line-height: 1.7; margin: -4px 0 15px; }
+.character-list { display: flex; flex-direction: column; }
+.character-row { display: flex; align-items: center; justify-content: space-between; gap: 15px; padding: 15px 0; border-top: 1px solid #eeece5; }
+.character-info { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+.character-info strong { font-size: 14px; }
+.character-info span { color: #77796b; font-size: 11px; line-height: 1.5; }
+.character-info .mood-line { color: #686b59; }
+.job-controls { display: flex; gap: 7px; flex-shrink: 0; }
+select { border: 1px solid #d8d4c9; border-radius: 7px; background: white; padding: 8px; color: #34342e; }
+.job-controls button { font-size: 12px; white-space: nowrap; }
+.action-footer { border-top: 1px solid #eeece5; margin-top: 7px; padding-top: 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.action-footer span { color: #77796b; font-size: 12px; }
+.primary-button { color: white; background: #596b57; border-color: #596b57; }
+.primary-button:hover:not(:disabled) { color: white; background: #465744; }
+.side-column { display: flex; flex-direction: column; gap: 16px; }
+.status-list { margin: 0; }
+.status-list div { display: flex; justify-content: space-between; padding: 10px 0; border-top: 1px solid #eeece5; font-size: 12px; }
+.status-list dt { color: #77796b; }
+.status-list dd { margin: 0; font-weight: 600; }
+.log-list { padding-left: 20px; margin: 0; }
+.log-list li { color: #68685e; font-size: 11px; line-height: 1.7; padding: 5px 0; border-bottom: 1px solid #f0eee8; }
+footer { text-align: center; color: #969387; font-size: 10px; padding: 22px 0 0; }
+@media (max-width: 760px) {
+  .app-shell { width: min(100% - 24px, 600px); padding-top: 22px; }
+  .resource-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .main-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .topbar { align-items: center; }
+  .character-row { align-items: flex-start; flex-direction: column; }
+  .job-controls { width: 100%; }
+  .job-controls select { flex: 1; min-width: 0; }
+  .job-controls button { min-width: 92px; }
+  .panel, .resource-panel { padding: 15px; }
+}
